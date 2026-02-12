@@ -1,0 +1,10 @@
+<!-- BIG IMAGE -->
+<div class="swiper picks__gallery-main">
+  <div class="swiper-wrapper">
+    <% picks.forEach(p => { %>
+    <div class="swiper-slide">
+      <%- include('picks-card-big.html', { pick: p }) %>
+    </div>
+    <% }) %>
+  </div>
+</div>

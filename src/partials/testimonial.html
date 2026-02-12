@@ -1,0 +1,17 @@
+<article class="testimonials__card">
+  <p class="testimonials__card-text">
+    <%= text %>
+  </p>
+  <div class="testimonials__card-author">
+    <img src="<%= user.avatarUrl %>" alt="<%= user.name %>  avatar" class="testimonials__card-author-img" />
+
+    <div class="testimonials__card-author-info">
+      <p class="text2 testimonials__card-author-name">
+        <%= user.name %>
+      </p>
+      <p class="p1 testimonials__card-location">
+        <%= user.location %>
+      </p>
+    </div>
+  </div>
+</article>

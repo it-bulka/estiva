@@ -1,0 +1,14 @@
+<div class="swiper testimonials__slider">
+  <div class="swiper-wrapper">
+    <% reviews.forEach(r => { %>
+      <div class="swiper-slide">
+        <%- include('src/partials/testimonial.html', r) %>
+      </div>
+    <% }) %>
+  </div>
+
+  <div class="testimonials__nav-btns">
+    <%- include('src/partials/btn-nav-prev.html', { className:  'testimonials__slider-btn-prev' }) %>
+    <%- include('src/partials/btn-nav-next.html', { className: 'testimonials__slider-btn-next' }) %>
+  </div>
+</div>

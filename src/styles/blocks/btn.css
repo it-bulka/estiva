@@ -1,0 +1,89 @@
+.btn {
+    border: 1px solid var(--color-btn-bg);
+    border-radius: var(--btn-border-radius); /* 38px */
+    padding: 0.78125rem 1.78125rem; /* 12.5px 28.5px */
+
+    font-size: var(--font-sm);
+    line-height: var(--line-height-lg);
+
+    transition: all 0.4s;
+
+    cursor: pointer;
+    user-select: none;
+}
+
+.btn * {
+    cursor: inherit;
+}
+
+.btn.btn--arrow {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0.78125rem 1.65625rem; /* 12.5px 26.5px */
+
+    font-size: var(--font-md);
+    line-height: var(--line-height-lg);
+}
+
+.btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+/* base btn */
+.btn--base {
+    background-color: transparent;
+    color: var(--color-text);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .btn--base:hover {
+        background: var(--color-btn-bg);
+        color: var(--color-text-reverse);
+    }
+}
+
+@media (hover: none) {
+    .btn--base:active {
+        background: var(--color-btn-bg);
+        color: var(--color-text-reverse);
+    }
+}
+/* reverse btn */
+
+.btn--reverse {
+    background: var(--color-btn-bg);
+    color: var(--color-text-reverse);
+}
+
+@media (hover: hover) and (pointer: fine) {
+    .btn--reverse:hover {
+        background-color: transparent;
+        color: var(--color-text);
+    }
+}
+
+@media (hover: none) {
+    .btn--reverse:active {
+        background-color: transparent;
+        color: var(--color-text);
+    }
+}
+/* with arrow btn */
+
+/* navigation btn */
+.btn--nav-prev,
+.btn--nav-next {
+    min-width: clamp(18px, 5.7vw, 82px);
+    min-height: clamp(10px, 3.125vw, 45px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn--nav-prev svg {
+    scale: -1
+}
+
+

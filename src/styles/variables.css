@@ -1,0 +1,65 @@
+:root {
+    font-family: 'Manrope', 'Inter', 'Arial', sans-serif;
+    font-weight: 400;
+    font-size: clamp(var(--font-base-min), 16px + ((100vw - 1440px) * 0.005), 20px);
+
+    color-scheme: light dark;
+    color: var(--color-text);
+    background-color: var(--color-bg-primary);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    /* COLORS */
+    --color-bg-primary: var(--dark);
+    --color-bg-secondary: var(--brown);
+    --color-btn-bg: var(--white);
+    --btn-border-color: var(--white);
+    --color-text: var(--white);
+    --color-text-reverse: var(--dark);
+    --color-accent: var(--brown);
+
+    --brown: #363732;
+    --dark: #1C1A1F;
+    --dark-rgb: 28, 26, 31;
+    --white: #FFFFFF;
+
+    /* TYPOGRAPHY */
+    --font-base-min:  12px;
+    --font-sm:  0.875rem;   /* 14 */
+    --font-md:  1rem;       /* 16px */
+    --font-lg:  1.25rem;     /* 20px */
+    --font-xl:  2rem;       /* 32px */
+    --font-2xl:  3rem;      /* 48px */
+    --font-3xl:  3.875rem;  /* 62px */
+    --font-4xl:  4.75rem;    /* 76px */
+
+    --line-height-sm:  96%;
+    --line-height-md:  120%;
+    --line-height-lg:  122%;
+    --line-height-xl:  150%;
+
+    /* SPACES */
+    --spacing-block-md: clamp(20px, 6.67vw,96px);
+
+    --btn-border-radius: 2.375rem; /* 38px */
+    --border-radius-block: 1.0625rem; /* 17px */
+
+    /* CONTAINER */
+    --container-max-width: 1440px; /* 1368px + 36px + 36px */
+    --container-px: clamp(16px, 2.5vw, 36px); /* 36px /  1440px */
+    --inner-container-px: var(--container-px); /* 36px */
+}
+
+@media screen and (max-width: 768px) {
+    :root {
+        --font-base-min:  16px;
+
+        --font-xl:  1.3rem;
+        --font-2xl:  2.2rem;
+        --font-3xl:  2.5rem;
+        --font-4xl:  3rem;
+    }
+}

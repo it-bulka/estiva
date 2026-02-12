@@ -1,0 +1,26 @@
+.why-us {
+    padding: var(--spacing-block-md) 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.why-us__text {
+    flex: 1;
+    max-width: 66%;
+
+    font-size: var(--font-2xl);
+    line-height: var(--line-height-md);
+}
+
+@media screen and (max-width: 580px) {
+    .why-us {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .why-us__text {
+        max-width: 100%;
+    }
+}

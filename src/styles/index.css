@@ -1,0 +1,19 @@
+@import "variables.css";
+@import "reset-additional.css";
+@import "general.css";
+@import "components.css";
+@import "blocks/btn.css";
+@import "blocks/card.css";
+@import "blocks/property.css";
+@import "blocks/why-us.css";
+@import "blocks/find.css";
+@import "blocks/invest.css";
+@import "blocks/examples.css";
+@import "blocks/picks.css";
+@import "blocks/steps.css";
+@import "blocks/testimonials.css";
+@import "blocks/fqa.css";
+@import "blocks/header.css";
+@import "blocks/footer.css";
+@import "blocks/subscribe.css";
+

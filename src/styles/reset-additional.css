@@ -1,0 +1,28 @@
+* {
+    box-sizing: border-box;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    object-fit: cover;
+}
+
+button {
+    border: none;
+    padding: 0;
+}
+
+svg {
+    stroke: currentColor;
+    fill: currentColor;
+}
+
+input,
+input:focus {
+    outline: none;
+    border: 0;
+}

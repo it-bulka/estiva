@@ -1,0 +1,4 @@
+.card__text {
+    margin-top: clamp(7px, 2.22vw, 32px);
+    margin-bottom: clamp(12px, 3.82vw, 55px);
+}

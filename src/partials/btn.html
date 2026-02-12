@@ -1,0 +1,8 @@
+<%
+const allowed = ['base', 'reverse']
+const btnType = allowed.includes(type) ? type : 'base'
+%>
+
+<button class="btn btn--<%= btnType %>">
+  <%= title %>
+</button>

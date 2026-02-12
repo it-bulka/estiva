@@ -1,0 +1,23 @@
+import 'reset-css/reset.css';
+import '../styles/index.css'
+import { initPicksGallery } from "./picks-gallery.js";
+import { initTestimonialsSlider } from "./testimonials-slider.js";
+import { smoothScroll } from "./smoothScroll.js";
+import { updateConsts } from "./consts.js";
+import { handleClosingNavigationOnMobile } from "./handleClosingNavigationOnMobile.js";
+import { handleTogglingNav } from "./handleClosingNavigationOnMobile.js";
+import { toggleAccordion } from "./toggleAccordion.js";
+
+document.addEventListener('DOMContentLoaded', () => {
+  initPicksGallery();
+  initTestimonialsSlider();
+  smoothScroll();
+  handleClosingNavigationOnMobile();
+  handleTogglingNav();
+  toggleAccordion();
+
+  document.addEventListener('resize', () => {
+    updateConsts()
+    handleClosingNavigationOnMobile()
+  })
+});

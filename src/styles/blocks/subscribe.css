@@ -1,0 +1,27 @@
+.subscribe {
+    padding: 0.5rem 0.5rem 0.5rem 1.5625rem; /* 8px 8px 8px 25px*/
+    border-radius: var(--btn-border-radius);
+    border: 1px solid var(--btn-border-color);
+    display: flex;
+    align-items: center;
+}
+
+.subscribe__label {
+    flex: 1;
+}
+
+.subscribe__input {
+    background-color: transparent;
+    color: var(--color-text);
+
+    width: 100%;
+}
+
+.subscribe__input::placeholder {
+    color: var(--color-text);
+    opacity: 0.6;
+}
+
+.subscribe__btn {
+
+}

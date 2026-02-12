@@ -1,0 +1,22 @@
+body.no-scroll {
+    overflow: hidden;
+}
+.container {
+    max-width: var(--container-max-width);
+    padding: 0 var(--container-px);
+    margin: 0 auto;
+}
+
+.inner-container {
+    padding-right: var(--inner-container-px);
+    padding-left: var(--inner-container-px);
+}
+
+.logo {
+    width: 90px;
+    height: 20px;
+}
+
+main.container {
+    padding-top: var(--container-px);
+}

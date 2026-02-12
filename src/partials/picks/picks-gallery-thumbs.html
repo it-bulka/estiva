@@ -1,0 +1,12 @@
+<!-- THUMBNAILS -->
+<div class="swiper picks__gallery-thumbs">
+  <div class="swiper-wrapper">
+
+    <% picks.forEach(p => { %>
+    <div class="swiper-slide">
+      <img src="<%= p.src %>" alt="<%= p.name %>" />
+    </div>
+    <% }) %>
+
+  </div>
+</div>

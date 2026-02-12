@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+    <!-- Swiper -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <title>estiva</title>
+  </head>
+  <body>
+    <main class="container">
+      <div class="inner-container banner-wrapper">
+        <header role="banner">
+          <img class="logo" alt="logo" src="%BASE_URL%assets/img/logo.webp" />
+
+          <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+
+          <label for="nav-toggle" class="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+           <nav class="nav">
+            <% navBtns.forEach(link => { %>
+            <%- include('src/partials/link.html', link) %>
+            <% }) %>
+          </nav>
+        </header>
+
+        <section class="property" id="property">
+          <div class="property__content">
+            <div class="property__content-block  card">
+              <h1 class="property__content-title card__title h1">
+                Smarter Ways to Invest <span class="bold">in Property</span>
+              </h1>
+              <p class="card__text p1">
+                Discover strategic, data-driven approaches to grow your wealth through real estate. Whether you're a beginner or seasoned investor, we offer smart tools, expert insights, and profitable opportunities to help you invest wisely.
+              </p>
+
+              <%- include('src/partials/btn-with-arrow.html', { title: "Get Started" }) %>
+            </div>
+
+            <div class="property__content-block">
+              <div class="property__content-stats">
+                <h4 class="h3">300+</h4>
+                <p class="p1">Curated Properties</p>
+              </div>
+
+              <div class="property__content-stats">
+                <h4 class="h3">90%</h4>
+                <p class="p1">see returns fast</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="property__stats">
+            <h4 class="text1">Trusted by <span class="property__stats--bold-text">20K+</span> Users</h4>
+            <p class="p1">Join a growing community of smart investors.</p>
+          </div>
+        </section>
+      </div>
+
+      <section class="why-us inner-container">
+        <p class="text2">Why Us</p>
+        <p class="why-us__text">
+          Guiding your property investment journey with expert insights and tailored strategies to <span class="bold">meet your financial goals</span>.
+        </p>
+      </section>
+
+      <section class="invest">
+        <div class="invest__block invest__block--item1 invest__block--item1">
+          <div class=" inner-container">
+            <div class="card ">
+              <h1 class="card__title title">
+                Simple & Accessible Property <span class="bold">Investing in Singapore</span>
+              </h1>
+              <p class="card__text p1">
+                Getting into Singapore property is easier than you think. With low entry points and a simple process, anyone can start even with a small budget. In fact, 85% of our investors start with under $300 and earn monthly rental income within weeks.
+              </p>
+
+              <%- include('src/partials/btn-with-arrow.html', { title: "Get Started" }) %>
+            </div>
+          </div>
+
+          <img class="invest__image" src="%BASE_URL%assets/img/houses/3.webp" alt="invest" />
+        </div>
+
+        <div class="invest__block invest__block--item2">
+          <img class="invest__image" src="%BASE_URL%assets/img/houses/1.webp" alt="esteem" />
+        </div>
+        <div class="invest__block invest__block--item3">
+          <img class="invest__image" src="%BASE_URL%assets/img/houses/2.webp" alt="esteem" />
+        </div>
+      </section>
+
+      <section class="picks" id="picks">
+        <%- include('src/partials/picks/picks-gallery.html') %>
+      </section>
+
+      <section class="steps" id="steps">
+        <div class="steps__header inner-container">
+          <h1 class="title steps__header-title">
+            Your First Step into <span class="bold">Property Investment</span>
+          </h1>
+          <p class="p1 steps__header-text">
+            Starting your investment journey can be both exciting and empowering. In this guide, we’ll walk you through the key steps to help you build your portfolio with clarity and confidence.
+          </p>
+        </div>
+
+        <div class="steps__cards">
+          <% stepCards.forEach(card => { %>
+          <%- include('src/partials/step-card.html', card) %>
+          <% }) %>
+        </div>
+      </section>
+
+      <section class="fqa" id="fqa">
+        <div class="inner-container fqa__header">
+          <p class="text2">FAQs</p>
+          <p class="title fqa__header-title">
+            <span>Not Sure Where to Start?</span> <span class="bold">These FAQs Will Help</span>
+          </p>
+        </div>
+
+        <ul class="fqa__list accordion">
+          <% fqa.forEach(answer => { %>
+          <%- include('src/partials/fqa.html', answer) %>
+          <% }) %>
+        </ul>
+      </section>
+
+      <section class="inner-container testimonials" id="testimonials">
+        <%- include('src/partials/testimonials-slider.html') %>
+      </section>
+
+      <section class="find">
+        <div class="find__col--1">
+          <img src="%BASE_URL%assets/img/houses/6.webp" alt="esteem" >
+        </div>
+
+        <div class="find__col--2">
+          <h3 class="title find__title">Find the Home You’ve <span class="bold">Been Waiting For</span> </h3>
+          <%- include('src/partials/btn.html', { title: "Get started", type: "base" }) %>
+        </div>
+
+        <div class="find__col--1">
+          <img src="%BASE_URL%assets/img/houses/11.webp" alt="esteem" >
+        </div>
+      </section>
+    </main>
+
+    <%- include('src/partials/footer.html') %>
+
+    <script type="module" src="/src/scripts/main.js"></script>
+  </body>
+</html>
