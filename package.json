@@ -1,16 +1,20 @@
 {
-  "name": "estiva-gsap-landing",
+  "homepage": "https://it-bulka.github.io/estiva/",
+  "name": "estiva",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "images": "node scripts/images.js",
     "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "build": "npm run images & vite build",
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "devDependencies": {
     "ejs": "^4.0.1",
+    "gh-pages": "^6.3.0",
     "sharp": "^0.34.5",
     "svgo": "^4.0.0",
     "vite": "^7.3.1",
