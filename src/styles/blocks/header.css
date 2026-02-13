@@ -15,6 +15,7 @@ header {
     display: none;
     width: 32px;
     cursor: pointer;
+    z-index: 99999999;
 }
 .burger span {
     display: block;

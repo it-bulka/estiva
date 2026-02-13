@@ -16,7 +16,7 @@ export const toggleAccordion = () => {
 }
 
 export const setAccordionSettings = () => {
-  if (!isMobile) {
+  if (!isMobile()) {
     document.querySelectorAll(".accordion__button").forEach(btn => {
       btn.setAttribute("aria-expanded", "true");
     });

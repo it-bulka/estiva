@@ -3,25 +3,27 @@ import '../styles/index.css'
 import { initPicksGallery } from "./picks-gallery.js";
 import { initTestimonialsSlider } from "./testimonials-slider.js";
 import { smoothScroll } from "./smoothScroll.js";
-import { updateConsts } from "./consts.js";
-import { handleClosingNavigationOnMobile } from "./handleClosingNavigationOnMobile.js";
-import { handleTogglingNav } from "./handleClosingNavigationOnMobile.js";
-import { toggleAccordion } from "./toggleAccordion.js";
+import { initNav } from "./initNav.js";
+import { toggleAccordion, setAccordionSettings } from "./toggleAccordion.js";
 import { gsapAnimation } from "./gsapAnimation.js";
 import { subscribe } from "./subscribe.js";
 
-document.addEventListener('DOMContentLoaded', () => {
+const restartFnOnResize = () => {
   initPicksGallery();
   initTestimonialsSlider();
-  smoothScroll();
-  handleClosingNavigationOnMobile();
-  handleTogglingNav();
+  initNav()
   toggleAccordion();
   gsapAnimation()
+  setAccordionSettings()
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  smoothScroll();
   subscribe()
 
-  document.addEventListener('resize', () => {
-    updateConsts()
-    handleClosingNavigationOnMobile()
-  })
+  restartFnOnResize()
 });
+
+document.addEventListener('resize', () => {
+  restartFnOnResize()
+})

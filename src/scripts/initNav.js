@@ -1,14 +1,13 @@
 import { isMobile } from "./consts.js";
 
-const nav = document.querySelector(".nav");
-const burgerInput = document.querySelector("#nav-toggle");
-
-export function handleClosingNavigationOnMobile() {
-  if (!isMobile) return;
-
+export function initNav() {
+  const nav = document.querySelector(".nav");
+  const burgerInput = document.querySelector("#nav-toggle");
   if (!nav || !burgerInput) return;
 
   nav.addEventListener("click", (e) => {
+    if (!isMobile()) return;
+
     const link = e.target.closest("a");
     if (!link) return;
 
@@ -20,17 +19,8 @@ export function handleClosingNavigationOnMobile() {
       window.location.href = link.href;
     }, { once: true });
   });
-}
-
-export function handleTogglingNav() {
-  if (!nav || !burgerInput) return;
 
   burgerInput.addEventListener("change", (e) => {
-    if(e.target.checked) {
-      document.body.classList.add("no-scroll");
-    } else {
-      document.body.classList.remove("no-scroll");
-    }
-  })
-
+    document.body.classList.toggle("no-scroll", e.target.checked);
+  });
 }
