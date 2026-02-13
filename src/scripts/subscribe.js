@@ -25,7 +25,10 @@ export const subscribe = () => {
   });
 
   input.addEventListener("input", () => {
-    if (result.innerText) removeResult(result)
+    if (result.innerText) {
+      form.style.borderColor = "white";
+      removeResult(result)
+    }
   });
 }
 
