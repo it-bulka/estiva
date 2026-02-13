@@ -1,3 +1,4 @@
+import { isMobile } from "./consts.js";
 export const toggleAccordion = () => {
   const accordion = document.querySelector(".accordion");
   if(!accordion) return;
@@ -12,4 +13,12 @@ export const toggleAccordion = () => {
     const content = btn.nextElementSibling;
     if(content) content.classList.toggle("active");
   });
+}
+
+export const setAccordionSettings = () => {
+  if (!isMobile) {
+    document.querySelectorAll(".accordion__button").forEach(btn => {
+      btn.setAttribute("aria-expanded", "true");
+    });
+  }
 }

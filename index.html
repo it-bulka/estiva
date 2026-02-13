@@ -13,7 +13,19 @@
       href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
     />
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-    <title>estiva</title>
+
+    <meta property="og:title" content="Estiva – Smarter Property Investment">
+    <meta property="og:description" content="Discover smart ways to invest in property in Singapore.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://it-bulka.github.io/estiva">
+    <meta property="og:image" content="https://it-bulka.github.io/estiva/assets/img/og-image.webp">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Estiva – Smarter Property Investment">
+    <meta name="twitter:description" content="Discover smart ways to invest in property in Singapore.">
+    <meta name="twitter:image" content="https://it-bulka.github.io/estiva/assets/img/og-image.webp">
+    <title>Estiva – Smarter Property Investment in Singapore</title>
+    <meta name="description" content="Discover smart ways to invest in property in Singapore. Learn from experts, access curated listings, and grow your wealth strategically.">
   </head>
   <body>
     <main class="container">
@@ -29,7 +41,7 @@
             <span></span>
           </label>
 
-           <nav class="nav">
+           <nav class="nav" aria-label="Main navigation">
             <% navBtns.forEach(link => { %>
             <%- include('src/partials/link.html', link) %>
             <% }) %>
@@ -91,14 +103,14 @@
             </div>
           </div>
 
-          <img class="invest__image" src="%BASE_URL%assets/img/houses/3.webp" alt="invest" />
+          <img class="invest__image" src="%BASE_URL%assets/img/houses/3.webp" alt="Modern property in Singapore, front view" loading="lazy" />
         </div>
 
         <div class="invest__block invest__block--item2">
-          <img class="invest__image" src="%BASE_URL%assets/img/houses/1.webp" alt="esteem" />
+          <img class="invest__image" src="%BASE_URL%assets/img/houses/1.webp" alt="Modern property in Singapore, front view" loading="lazy" />
         </div>
         <div class="invest__block invest__block--item3">
-          <img class="invest__image" src="%BASE_URL%assets/img/houses/2.webp" alt="esteem" />
+          <img class="invest__image" src="%BASE_URL%assets/img/houses/2.webp" alt="Modern property in Singapore, front view" loading="lazy" />
         </div>
       </section>
 
@@ -116,7 +128,7 @@
           </p>
         </div>
 
-        <div class="steps__cards">
+        <div class="steps__cards" role="list">
           <% stepCards.forEach(card => { %>
           <%- include('src/partials/step-card.html', card) %>
           <% }) %>
@@ -132,8 +144,8 @@
         </div>
 
         <ul class="fqa__list accordion">
-          <% fqa.forEach(answer => { %>
-          <%- include('src/partials/fqa.html', answer) %>
+          <% fqa.forEach((answer, index) => { %>
+          <%- include('src/partials/fqa.html', {...answer, index: index}) %>
           <% }) %>
         </ul>
       </section>
@@ -144,7 +156,7 @@
 
       <section class="find">
         <div class="find__col--1">
-          <img src="%BASE_URL%assets/img/houses/6.webp" alt="esteem" >
+          <img src="%BASE_URL%assets/img/houses/6.webp" alt="Modern property in Singapore, front view" loading="lazy" >
         </div>
 
         <div class="find__col--2">
@@ -153,7 +165,7 @@
         </div>
 
         <div class="find__col--1">
-          <img src="%BASE_URL%assets/img/houses/11.webp" alt="esteem" >
+          <img src="%BASE_URL%assets/img/houses/11.webp" alt="Modern property in Singapore, front view" loading="lazy" >
         </div>
       </section>
     </main>

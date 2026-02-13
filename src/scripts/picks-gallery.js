@@ -29,6 +29,16 @@ export const initPicksGallery = () => {
         prevSlide.style.transition = 'opacity 0.7s';
         activeSlide.style.transition = 'opacity 1.2s, transform 1.2s';
       },
+      init: (swiper) => {
+        swiper.el.setAttribute("role", "region");
+        swiper.el.setAttribute("aria-roledescription", "carousel");
+        swiper.el.setAttribute("aria-label", "Featured properties slider");
+
+        swiper.slides.forEach((slide, i) => {
+          slide.setAttribute("role", "group");
+          slide.setAttribute("aria-label", `Slide ${i + 1}`);
+        });
+      }
     },
     thumbs: {
       swiper: thumbs,

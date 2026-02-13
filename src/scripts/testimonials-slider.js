@@ -10,5 +10,10 @@ export const initTestimonialsSlider = () => {
       nextEl: '.testimonials__slider-btn-next',
       prevEl: '.testimonials__slider-btn-prev',
     },
+    a11y: {
+      prevSlideMessage: 'Previous testimonial',
+      nextSlideMessage: 'Next testimonial',
+      slideLabelMessage: '{{index}} of {{slidesLength}}',
+    },
   });
 }

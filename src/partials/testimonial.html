@@ -1,9 +1,9 @@
-<article class="testimonials__card">
+<article class="testimonials__card" role="group" aria-label="Testimonial from <%= user.name %>">
   <p class="testimonials__card-text">
     <%= text %>
   </p>
   <div class="testimonials__card-author">
-    <img src="<%= user.avatarUrl %>" alt="<%= user.name %>  avatar" class="testimonials__card-author-img" />
+    <img src="<%= user.avatarUrl %>" alt="<%= user.name %>  avatar" class="testimonials__card-author-img" loading="lazy" />
 
     <div class="testimonials__card-author-info">
       <p class="text2 testimonials__card-author-name">

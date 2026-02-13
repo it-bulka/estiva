@@ -1,7 +1,7 @@
-<div class="swiper testimonials__slider">
+<div class="swiper testimonials__slider" role="region" aria-label="Customer Testimonials">
   <div class="swiper-wrapper">
     <% reviews.forEach(r => { %>
-      <div class="swiper-slide">
+      <div class="swiper-slide" role="group" aria-label="Testimonial">
         <%- include('src/partials/testimonial.html', r) %>
       </div>
     <% }) %>
