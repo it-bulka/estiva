@@ -7,6 +7,7 @@ import { updateConsts } from "./consts.js";
 import { handleClosingNavigationOnMobile } from "./handleClosingNavigationOnMobile.js";
 import { handleTogglingNav } from "./handleClosingNavigationOnMobile.js";
 import { toggleAccordion } from "./toggleAccordion.js";
+import { gsapAnimation } from "./gsapAnimation.js";
 
 document.addEventListener('DOMContentLoaded', () => {
   initPicksGallery();
@@ -15,6 +16,7 @@ document.addEventListener('DOMContentLoaded', () => {
   handleClosingNavigationOnMobile();
   handleTogglingNav();
   toggleAccordion();
+  gsapAnimation()
 
   document.addEventListener('resize', () => {
     updateConsts()

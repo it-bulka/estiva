@@ -42,21 +42,21 @@
               <h1 class="property__content-title card__title h1">
                 Smarter Ways to Invest <span class="bold">in Property</span>
               </h1>
-              <p class="card__text p1">
+              <p class="property__content-text card__text p1">
                 Discover strategic, data-driven approaches to grow your wealth through real estate. Whether you're a beginner or seasoned investor, we offer smart tools, expert insights, and profitable opportunities to help you invest wisely.
               </p>
 
               <%- include('src/partials/btn-with-arrow.html', { title: "Get Started" }) %>
             </div>
 
-            <div class="property__content-block">
+            <div class="property__content-block" id="counters">
               <div class="property__content-stats">
-                <h4 class="h3">300+</h4>
+                <h4 class="h3 counter" data-target="300" data-suffix="+">300+</h4>
                 <p class="p1">Curated Properties</p>
               </div>
 
               <div class="property__content-stats">
-                <h4 class="h3">90%</h4>
+                <h4 class="h3 counter" data-target="90" data-suffix="%">90%</h4>
                 <p class="p1">see returns fast</p>
               </div>
             </div>
@@ -79,11 +79,11 @@
       <section class="invest">
         <div class="invest__block invest__block--item1 invest__block--item1">
           <div class=" inner-container">
-            <div class="card ">
-              <h1 class="card__title title">
+            <div class="card invest-card">
+              <h1 class="card__title title invest-card__title">
                 Simple & Accessible Property <span class="bold">Investing in Singapore</span>
               </h1>
-              <p class="card__text p1">
+              <p class="card__text p1 invest-card__text">
                 Getting into Singapore property is easier than you think. With low entry points and a simple process, anyone can start even with a small budget. In fact, 85% of our investors start with under $300 and earn monthly rental income within weeks.
               </p>
 

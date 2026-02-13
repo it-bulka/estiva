@@ -4,6 +4,11 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
+    overflow: hidden;
+}
+
+.why-us > * {
+    opacity: 1;
 }
 
 .why-us__text {

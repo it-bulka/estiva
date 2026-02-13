@@ -38,8 +38,17 @@
     gap: clamp(5px, 1.39vw, 20px);
 }
 
+.picks__header {
+    overflow-x: hidden;
+}
+
 .picks__header-title {
     margin-bottom: clamp(8px, 2.23vw, 32px);
+    opacity: 1;
+}
+
+.picks__header-text {
+    opacity: 1;
 }
 /* GALERY */
 
